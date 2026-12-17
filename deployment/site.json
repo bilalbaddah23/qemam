@@ -2,6 +2,6 @@
   "name": "Qemam",
   "slug": "qemam",
   "iisName": "ArtisanQemam",
-  "domain": "qemam.example.com",
+  "domain": "qemam.duckdns.org",
   "previewPort": 6060
 }

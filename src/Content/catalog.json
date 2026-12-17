@@ -1,50 +1,122 @@
 {
   "brand": "Qemam",
+  "contactMode": "marketplace",
+  "phone": "",
+  "displayPhone": "",
+  "instagram": "",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=qemam",
+  "category": "Trail gear",
+  "tagline": "Ready for the climb",
+  "intro": "Compare hiking poles, merino wool socks and a bottle for your next walk in the Lebanese mountains.",
+  "about": "Qemam makes hiking gear for the Lebanese trails: merino wool socks, hiking poles and a water bottle. Every product is listed on Made by Nature, ready to order.",
+  "hours": "",
+  "hero": "/images/merino-wool-socks-black-m-pcs-qemam.jpg",
+  "story": "/images/merino-wool-socks-grey-m-pcs-qemam.jpg",
+  "galleryImages": [],
   "products": [
     {
-      "title": "Socks Merino Wool Black (Pcs) \u2013 Qemam",
-      "url": "https://madebynaturelb.com/shop/merino-wool-socks-black-m-pcs-qemam/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2025/08/Socks-Merino-Wool-Black-Pcs-Qemam1-scaled.jpg",
-      "price": "23.00",
-      "file": "merino-wool-socks-black-m-pcs-qemam.jpg"
+      "id": "socks-merino-wool-black-pcs",
+      "name": "Socks Merino Wool Black (Pcs)",
+      "collection": "Socks",
+      "audience": "Discover",
+      "family": "",
+      "description": "Socks Merino Wool Black (Pcs), from Qemam. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 23.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/merino-wool-socks-black-m-pcs-qemam.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/merino-wool-socks-black-m-pcs-qemam/"
     },
     {
-      "title": "Socks Merino Wool Grey (Pcs) \u2013 Qemam",
-      "url": "https://madebynaturelb.com/shop/merino-wool-socks-grey-m-pcs-qemam/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2025/08/Socks-Merino-Wool-Grey-Pcs-Qemam3-scaled.jpg",
-      "price": "23.00",
-      "file": "merino-wool-socks-grey-m-pcs-qemam.jpg"
+      "id": "socks-merino-wool-grey-pcs",
+      "name": "Socks Merino Wool Grey (Pcs)",
+      "collection": "Socks",
+      "audience": "Discover",
+      "family": "",
+      "description": "Socks Merino Wool Grey (Pcs), from Qemam. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 23.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/merino-wool-socks-grey-m-pcs-qemam.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/merino-wool-socks-grey-m-pcs-qemam/"
     },
     {
-      "title": "Water Bottle (Pcs) \u2013 Qemam",
-      "url": "https://madebynaturelb.com/shop/water-bottle-1200ml-pcs-qemam/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2025/08/Water-Bottle-Pcs-Qemam3-scaled.jpg",
-      "price": "27.00",
-      "file": "water-bottle-1200ml-pcs-qemam.jpg"
+      "id": "water-bottle-pcs",
+      "name": "Water Bottle (Pcs)",
+      "collection": "Bottles",
+      "audience": "Discover",
+      "family": "",
+      "description": "Water Bottle (Pcs), from Qemam. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 27.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/water-bottle-1200ml-pcs-qemam.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/water-bottle-1200ml-pcs-qemam/"
     },
     {
-      "title": "Hiking Poles Electric Blue (Pcs) \u2013 Qemam",
-      "url": "https://madebynaturelb.com/shop/electric-blue-hiking-poles-pcs-qemam/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2025/08/Hiking-Poles-Electric-Blue-Pcs-Qemam2-scaled.jpg",
-      "price": "27.00",
-      "file": "electric-blue-hiking-poles-pcs-qemam.jpg"
+      "id": "hiking-poles-electric-blue-pcs",
+      "name": "Hiking Poles Electric Blue (Pcs)",
+      "collection": "Hiking poles",
+      "audience": "Discover",
+      "family": "",
+      "description": "Hiking Poles Electric Blue (Pcs), from Qemam. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 27.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/electric-blue-hiking-poles-pcs-qemam.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/electric-blue-hiking-poles-pcs-qemam/"
     },
     {
-      "title": "Hiking Poles Bold Red (Pcs) \u2013 Qemam",
-      "url": "https://madebynaturelb.com/shop/bold-red-hiking-poles-pcs-qemam/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2025/08/Hiking-Poles-Bold-Red-Pcs-Qemam1-scaled.jpg",
-      "price": "27.00",
-      "file": "bold-red-hiking-poles-pcs-qemam.jpg"
+      "id": "hiking-poles-bold-red-pcs",
+      "name": "Hiking Poles Bold Red (Pcs)",
+      "collection": "Hiking poles",
+      "audience": "Discover",
+      "family": "",
+      "description": "Hiking Poles Bold Red (Pcs), from Qemam. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 27.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/bold-red-hiking-poles-pcs-qemam.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/bold-red-hiking-poles-pcs-qemam/"
     },
     {
-      "title": "Hiking Poles Carbon Fiber (Pcs) \u2013 Qemam",
-      "url": "https://madebynaturelb.com/shop/carbon-fiber-poles-pcs-qemam/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2025/08/Hiking-Poles-Carbon-Fiber-Pcs-Qemam1-scaled.jpg",
-      "price": "55.00",
-      "file": "carbon-fiber-poles-pcs-qemam.jpg"
+      "id": "hiking-poles-carbon-fiber-pcs",
+      "name": "Hiking Poles Carbon Fiber (Pcs)",
+      "collection": "Hiking poles",
+      "audience": "Discover",
+      "family": "",
+      "description": "Hiking Poles Carbon Fiber (Pcs), from Qemam. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 55.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/carbon-fiber-poles-pcs-qemam.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/carbon-fiber-poles-pcs-qemam/"
     }
   ],
-  "currency": "USD",
-  "checked": "2026-12-17",
-  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=qemam"
+  "services": [],
+  "branches": []
 }
